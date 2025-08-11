@@ -1,0 +1,8 @@
+name: SilkSpawner1_16
+version: '${project.version}'
+main: net.scr.silkspawner1_16.SilkSpawner1_16
+api-version: '1.16'
+commands:
+  giveSpawner:
+    description:
+      you can get spawner with mob in spawner
